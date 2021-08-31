@@ -1,0 +1,1 @@
+My name is Damion Lyman, and my handle (DLyman2022) is meant to reference my name alongside the expected date of graduation. Currently, I am a fourth year Cybersecurity and Networking student (CNCS) at Champlain College 
