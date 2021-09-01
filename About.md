@@ -1,2 +1,2 @@
 My name is Damion Lyman, and my handle (DLyman2022) is meant to reference my name (**D**amion **Lyman**) alongside the expected year of graduation (2022). 
-* [That's all I have right now... will add more later]
+* That's all I have right now... will add more later
