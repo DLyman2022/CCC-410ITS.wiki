@@ -9,10 +9,11 @@
     - [LinkedIn](https://www.linkedin.com/in/damionlyman/)
 
 ## Capstone Topic Ideas 
-* Currently blank, but will be updated no later than 9/5/2021
+* [[Topic 1: Focusing on Web Application Pen-Testing]]
+* [[Topic 2:]]
 
 ## Capstone Design Projects
-* At some point, this will be populated when going into the first deep dive to see whether the project is reaching too far beyond the cosmos, or too menial to be considered a senior capstone project 
+* At some point, this will be populated when going into the first deep dive to see whether the project is reaching too far beyond the cosmos, or too menial to be considered a senior capstone project.
 
 ## Capstone Documentation 
 As the Capstone matures and ages-- much like a fine cheese or wine, this will be populated. 
