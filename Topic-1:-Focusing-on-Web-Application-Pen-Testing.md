@@ -1,5 +1,12 @@
 ## Topic (Definition) 
+This project, which is a bit wide open at the moment, is meant to focus on the implementation of web application pen testing tools/techniques and further exploring the usage in pen testing. This can encapsulate a number of tools and techniques for testing, but of course can be shaved down to only the most/more efficient tools and techniques and how well they can be used in pen testing. The overall hope is that whatever technique(s) is/are used, that it has exceptional value in pen-testing. 
 
-## Overview 
+## Overview
+**NOTE: Due to the scope, specific tools have not yet been identified (not down a T), but would include any techniques like SQL Injection, or tools like Nessus-- these aren't the limitations but are just stepping stones.** 
+
+Penetration testing is something I have always found interesting. When taking SEC-335 (Ethical Hacking), the number of tools and their usages was astounding, and it was exhilarating getting the results, even if doing so took a couple hours. I figured that the best way to get used to penetration testing was to widen my horizon and give myself much needed experience, as the more experience and exposure, the more prepared I will be for that particular topic. I would say that the only issue about the project is the fact that it is so wide open, that the necessity towards finding a particular tool/technique (especially modern) is crucial to the success of the project. Having taken SEC-335, I don't feel that I should have too much trouble making this implementation (at least not at the moment), but finding the best tool(s)/technique(s) (as mentioned) may take a bit of time. 
+
+As for why the topic matters, it comes down to a couple reasons. The first reason is that since no system/web application/et cetera will be completely secure, there will always be vulnerabilities to exploit-- and penetration testing can do this without malintent and damage to the system (most times). Additionally, no code (no matter what) is 100% perfect, so of course there will be vulnerabilities to exploit regardless of the severity. Some can be 'gamebreakers' while others can be tiny holes that need to get patched (eventually-- the sooner the better). Secondly, as building off the first reason, you want exploits and 'security holes' to be identified and fixed before any real damage can be enacted on the system.
 
 ## Description 
+For this project, the overall hope is that I am able to use a wide selection of tools (to start), while eventually honing down on some of the more modern/emerging technique(s) before eventually exploring the usage of such products in pen testing. The technique(s)/tool(s) have not yet been set in place. (Will add more later) 
