@@ -12,6 +12,10 @@
 * [[Topic 1: Focusing on Web Application Pen-Testing]]
 * [[Topic 2: Ripple20 Vulnerabilities in Treck TCP IP Stack]]
 
+##Capstone Decomposition
+* NOTE: This is, by no means, the final product and in time, should be developed more and more as the project takes a 'greater form'. 
+* [[Web Application Pen Testing Decomposition]]
+
 ## Capstone Design Projects
 * At some point, this will be populated when going into the first deep dive to see whether the project is reaching too far beyond the cosmos, or too menial to be considered a senior capstone project.
 
