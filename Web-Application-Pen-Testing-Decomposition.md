@@ -4,7 +4,7 @@
 
 This was made using Mindmap and can be found at [Web Application Pen Testing](https://atlas.mindmup.com/2021/09/b952a110141d11ecb1b8c1383d15a553/_web_application_pen_testing/index.html) on mindmap. 
 
-### Outline
+### Outline (Notes)
 * Web Application Pen-Testing
 	* Tools/Techniques
 
