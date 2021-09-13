@@ -1,11 +1,11 @@
 
 | | Citation |
 | -- | -- |
-| [1](references#1) | 
-|  |  |
-| [2](references#2) | 
-| |   |
-| [3](references#3) | 
-| |   |
+| [1](references#1) | [Al-Ahmad, Ahmad, et al. “Pen Testing for Web Applications.” International Journal of Information Technology and Web Engineering, vol. 7, no. 3, July 2012, p. 1. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=edsgao&AN=edsgcl.311498712&site=eds-live&scope=site.](https://go-gale-com.cobalt.champlain.edu/ps/i.do?p=AONE&u=vol_b92c&id=GALE%7CA311498712&v=2.1&it=r&sid=ebsco)
+| | This will help me in the pursuit of honing down the tools, through a technical preparation that will require many steps, as there will be many tests before the project really takes off. This should be a substantial piece of information to help me understand this topic a bit more.  |
+| [2](references#2) | [Sulaiman, Rejwan B., and Masud A. Rahi. "A Framework to Mitigate Attacks in Web Applications." IUP Journal of Computer Sciences, vol. 15, no. 1, 2021, pp. 22-59. ProQuest, https://cobalt.champlain.edu/login?url=https://www-proquest-com.cobalt.champlain.edu/scholarly-journals/framework-mitigate-attacks-web-applications/docview/2532205884/se-2?accountid=40345.](https://www-proquest-com.cobalt.champlain.edu/docview/2532205884?accountid=40345)
+| | This could be used solely to help understand attack mitigation. While this may the opposite of what I'm doing, as I want to find leverage and a particular technique to get access, it's never a bad idea to look at the opposite side of what you're doing. If you're attacking, it's never bad to understand the defense, and if you're defending, it's never bad to understand the offensive mindset. This may be a bit off-topic, but I thought it might be useful (ethically)  |
+| [3](references#3) | [Seng, Lim K., Norafida Ithnin, and Syed Z. M. Said. "The Approaches to Quantify Web Application Security Scanners Quality: A Review." International Journal of Advanced Computer Research, vol. 8, no. 38, 2018, pp. 285-312. ProQuest, https://cobalt.champlain.edu/login?url=https://www-proquest-com.cobalt.champlain.edu/scholarly-journals/approaches-quantify-web-application-security/docview/2130761654/se-2?accountid=40345, doi:http://dx.doi.org.cobalt.champlain.edu/10.19101/IJACR.2018.838012.](https://www-proquest-com.cobalt.champlain.edu/docview/2130761654?accountid=40345)
+| | This could be used to understand strengths and limitations to the particular project that I am focusing on. Each web application pen-testing technique may take a bit of time, therefore to understand the methodology is more important than ever.   |
 | [4](references#4) | 
 | |
