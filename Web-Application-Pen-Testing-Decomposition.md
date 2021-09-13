@@ -29,11 +29,11 @@ This was made using Mindmap and can be found at [Web Application Pen Testing](ht
 			* John the Ripper
 
 				This would take a bit longer since there are more steps, but it would be able to go through things quite effectively-- it's not a game-breaker but it will require a bit more work. The previous referral to how this works will be SEC335.
-			* Medusa
-
+			* Medusa 
+                                Refer to Hydra-- same logic applies
 				
 			* ncrack
-
+                                Refer to Hydra-- same logic applies
 				
 		* Passive Recon (?)
 
