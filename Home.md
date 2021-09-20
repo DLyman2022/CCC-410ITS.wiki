@@ -19,9 +19,10 @@
 ## Capstone Design Projects
 * At some point, this will be populated when going into the first deep dive to see whether the project is reaching too far beyond the cosmos, or too menial to be considered a senior capstone project.
 * [[Design Project 1 Complete]]
+  - This is where you can find the [milestone](https://github.com/DLyman2022/CCC-410ITS/milestones) (a bit of a work in progress) for this Design Project.
 * [[Design Project 2]] 
 
 ## Capstone Documentation 
 As the Capstone matures and ages-- much like a fine cheese or wine, this will be populated as the idea 'ferments'. 
-[[Capstone References]]
+* [[Capstone References]]
 
