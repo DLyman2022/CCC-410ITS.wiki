@@ -3,8 +3,9 @@
 * This wiki is a work-in-progress, but it will continually be fed information as the project matures and develops. The end product (at least for this semester) will be a culmination of my idea(s), alongside design a/an design proposal(s) and the implementation. 
 
 # CCC-410 Capstone Design
-## About the authors
+## About the author(s)
 * This section will include information about the author(s):
+* Damion Lyman
     - [[About]]
     - [LinkedIn](https://www.linkedin.com/in/damionlyman/)
 
