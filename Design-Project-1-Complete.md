@@ -6,11 +6,13 @@ For this portion, I will be (originally) taking a look at a bunch of tools to st
 * Researching modern/emerging tools 
   - Side objective (ultimately crucial): Hone a 'virtual toolbox' of tool(s)/technique(s) I can use.
 * Testing tools for effectiveness
+  - In other words, assessing which tools should be most effective for this project. 
 * Show value of tool(s)/technique(s)
   - Particularly following the success of ONE particular tool/technique, other tools will help elevate this one. 
 * Able to present value of tool(s)/technique(s) effectively. 
 ### Discrete Tasks
-* Continue Research on Techniques/Tools (September 19th to 26th)
+* Continue Research on Techniques/Tools (September 19th to 26th) 
+  - **[Updated in Milestones on 9/23/2021 for mostly condensed list]**
 * (IF necessary) Build Environment (September 27th to October 2nd)
 * Testing Tools (October 3rd thru 10th)
 * Show application of tool(s)/technique(s) via demo, essentially a mostly-working product (whether video or presentation) (October 3rd thru 10th)
