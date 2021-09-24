@@ -15,6 +15,7 @@ For this portion, I will be (originally) taking a look at a bunch of tools to st
 ### Discrete Tasks
 * Continue Research on Techniques/Tools (September 19th to 26th) 
   - **[Updated in Milestones on 9/23/2021 for mostly condensed list]**
+  - Also found above with **Current list of tools in mind**
 * (IF necessary) Build Environment (September 27th to October 2nd)
 * Testing Tools (October 3rd thru 10th)
 * Show application of tool(s)/technique(s) via demo, essentially a mostly-working product (whether video or presentation) (October 3rd thru 10th)
