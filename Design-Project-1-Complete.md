@@ -8,6 +8,10 @@ For this portion, I will be looking at a bunch of tools/techniques to see which 
 ### System Tools/System Requirements 
 - [[Additional Needs]]
 - [[Current list of tools in mind]] (Updated)
+ 
+### Scenarios for tools 
+[[Tool Scenarios]]
+> Scenarios for tools (found above), likely using either vulnerabilities already on that machine _or_ Damn Vulnerable Web Application 
 
 ### Milestone Objectives
 * Researching modern/emerging tools [**DONE**]
