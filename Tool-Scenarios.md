@@ -97,3 +97,24 @@ Output (in file format):
 [Results for basic-dirsearch.txt](https://github.com/DLyman2022/CCC-410ITS/blob/main/basic-dirsearch.txt)
 * This was meant to be more of a... basic search against an apache server I booted up on my Ubuntu box (Xubuntu). The only thing different about this compared to all the other ones is that this is meant to not just show status codes of 200 (this would be an _incredibly_ boring file if that was the case), this shows all possible status codes. 
 * I want to reiterate that while status codes of 200 are **excellent**, that status codes of 403 (or just not 404 status codes in general), at least give us a notice that it exists but it may require elevation or credentials to access. 
+
+## Lynis 
+- Lynis itself is an open-source security tool that helps audit systems (primarily Linux-based, such as the Kali box I have deployed).
+- This one, unlike the other tools, is less useful when it comes to actively break into a system-- but it provides great utility for system hardening (depending on your system, of course!) 
+
+* There are plenty of ways that you can do this, but the syntax I used:
+- Syntax: 
+```
+
+# This was what I used to run the audit
+lynis audit system
+#(you may also run lynis --pentest, as well)
+lynis audit system | ansi2html -l > localreport.html
+
+### To install ansi2html (on Kali Linux)
+sudo apt install kbtin
+
+# This was what I used to create a .HTML of the file, which I had to convert from HTML to Text to be legible in a file format 
+```
+The output of the test/Example of what the test would look like (from start to finish): 
+[locallynisrep.html](https://github.com/DLyman2022/CCC-410ITS/blob/main/locallynisrep.html)
