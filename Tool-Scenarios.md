@@ -25,6 +25,20 @@ wfuzz -c -f /home/kali/ok_baidu-sql.txt,raw -w /usr/share/wordlists/wfuzz/Inject
 * Output/Outcome: [Outcome for baidu.com](https://github.com/DLyman2022/CCC-410ITS/blob/main/ok_baidu-sql.txt)
 
 2) FFUF
+> Test Scenario 1:
+* Syntax: 
+```
+
+```
+Output (in file form):
+
+> Test Scenario 2:
+* Syntax:
+```
+
+```
+
+Output (in file form):
 
 3) Dirsearch
 
