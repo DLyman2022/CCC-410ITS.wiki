@@ -11,7 +11,7 @@ For this portion, I will be looking at a bunch of tools/techniques to see which 
  
 ### Scenarios for tools 
 [[Tool Scenarios]]
-> Scenarios for tools (found above), likely using either vulnerabilities already on that machine _or_ Damn Vulnerable Web Application 
+> Scenarios for tools (found above), likely using either vulnerabilities already on that machine _or_ Damn Vulnerable Web Application (testphp.vulnweb.com is also an option)
 
 ### Milestone Objectives
 * Researching modern/emerging tools [**DONE**]
