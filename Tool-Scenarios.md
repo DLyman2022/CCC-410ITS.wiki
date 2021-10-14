@@ -11,7 +11,7 @@
 wfuzz -c -f /home/kali/ok_cgi_vulnweb.txt,raw -w /usr/share/wordlists/wfuzz/vulns/cgis.txt --sc 200 http://testphp.vulnweb.com/FUZZ
 ```
   
-* Output/Outcome: 
+* Output/Outcome: [Outcome for vulnweb](https://github.com/DLyman2022/CCC-410ITS/blob/main/ok_cgi_vulnweb.txt)
 
 > Test Scenario 2: **Checking Username and Passwords**
 - This was run against http://baidu.com with outcome(s)/output, with the syntax as well.
