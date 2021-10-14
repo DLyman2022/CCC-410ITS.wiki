@@ -3,7 +3,7 @@
 1) Wfuzz
 > All general documentation, for specific questions on how to use certain options and arguments and so on, can be found at [Github_Documentation](https://github.com/xmendez/wfuzz) or [Other Documentation](https://wfuzz.readthedocs.io/en/latest/).
 
-> Test Scenario 1: **Checking Subdomains (http://www.(website).(.com/.edu/etc)/(some_subdomain)** 
+> Test Scenario 1: **Checking Directory Names (http://www.(website).(.com/.edu/etc)/(some_subdomain)** 
   - WFUZZ is a brute forcer, which means it will use the wordlists available to us to find if a certain subdomain exists if we specify the keyword _FUZZ_ in the http://www.website.com/FUZZ location, we can see if (based on the payload) that we get a response from the server.
 * Below is the syntax used + the outcome (in a file)
 > Syntax: 
@@ -25,12 +25,17 @@ wfuzz -c -f /home/kali/ok_baidu-sql.txt,raw -w /usr/share/wordlists/wfuzz/Inject
 * Output/Outcome: [Outcome for baidu.com](https://github.com/DLyman2022/CCC-410ITS/blob/main/ok_baidu-sql.txt)
 
 2) FFUF
-> Test Scenario 1:
+> Test Scenario 1: **CHECKING SUBDIRECTORIES FOR YAHOO WITHOUT DNS**
 * Syntax: 
 ```
-
+ffuf -c -w ~/Desktop/SecLists/Discovery/DNS/subdomains-top1million-5000.txt  -mc 200 -u http://yahoo.com -H "HOST: FUZZ.yahoo.com" -of md  -o /home/kali/yahoo-subdom2.txt
 ```
+- Like Wfuzz, -c and -w act the same, but **-mc** matches the codes (status codes like 200, 404, 400, 302, etc). 
+- **-u still defines the URL while **-H** denotes a header (HOST: FUZZ.yahoo.com for example)
+- **-of** sets the file format and **-o /dir/to/file/somethingsomething.txt** writes the output file-- instead of copying all information, only the matches results go here (much easier to read).
+
 Output (in file form):
+[Output for FUZZ.yahoo.com](https://github.com/DLyman2022/CCC-410ITS/blob/main/yahoo-subdom2.txt)
 
 > Test Scenario 2:
 * Syntax:
