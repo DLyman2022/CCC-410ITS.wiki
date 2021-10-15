@@ -1,0 +1,1 @@
+Video found @ Panopto: [Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2b8edb49-dccc-48d5-a99a-adc2000ab51b)
