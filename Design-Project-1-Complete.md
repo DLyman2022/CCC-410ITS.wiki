@@ -8,14 +8,14 @@ For this portion, I will be looking at a bunch of tools/techniques to see which 
 ### System Tools/System Requirements 
 - [[Additional Needs]]
 - [[Current list of tools in mind]] (Updated)
- 
+
+## Documentation 
 ### Scenarios for tools 
 [[Tool Scenarios]]
 > Scenarios for tools (found above), likely using either vulnerabilities already on that machine _or_ Damn Vulnerable Web Application (testphp.vulnweb.com is also an option)
-
 [[Installing Tools]]
-
-### Milestone Objectives
+[[Netplan For Systems]]
+## Milestone Objectives
 * Researching modern/emerging tools [**DONE**]
   - Side objective (ultimately crucial): Hone a 'virtual toolbox' of tool(s)/technique(s) I can use. [**MOSTLY DONE**-- JUST NEED TO TEST THEM]
 * Testing tools for effectiveness
