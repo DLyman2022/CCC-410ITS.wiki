@@ -7,7 +7,8 @@ At least at this point in time, the main gist of this entire operation is to loo
 > This is where you will find the project board for this particular design project. It is meant to show the tasks that either still remain open, need to be addressed, or since then have been closed. 
 
 ## Documentation 
-
+[[Research]]
+> If I continue with this project, you will see research here, and, furthermore, it will be added to references. 
 ***
 
 ## Milestone Objectives
