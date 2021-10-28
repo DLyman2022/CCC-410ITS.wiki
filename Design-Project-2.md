@@ -1,4 +1,4 @@
-# Project 2 (October 17th to TBD)
+# Project 2 (October 17th to November 17th)
 
 ## Milestone Description/Deliverable Statement
 At least at this point in time, the main gist of this entire operation is to look at how these particular vulnerabilities associated with Ripple20 in the Treck TCP/IP Stack could be leveraged in a cyber attack for malicious purposes. This would likely be best shown through a pen-testing example through a set of Virtual Machines (local or deployed in a cloud/VCenter). As an implementation project, the hope is that all goals/objectives are attainable in the span of ~3 weeks. 
@@ -18,7 +18,8 @@ At least at this point in time, the main gist of this entire operation is to loo
 
 ### Discrete Tasks 
 * Start research (18th to 22nd)
-* Build environment (if necessary) (25th to )
+* Build environment (if necessary) (25th to 27th)
+  - I can likely still use my Design Project 1 Environment to save space
 * Apply research to see if a pen-testing example of vulnerability is possible (in the short term) (28th to )
 * Show application of Ripple20 vulnerabilities through pen-testing example (TBD)
 ***
