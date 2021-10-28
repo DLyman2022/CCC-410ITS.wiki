@@ -23,7 +23,7 @@ At least at this point in time, the main gist of this entire operation is to loo
 ### Discrete Tasks 
 * Start research (18th to 22nd)
 * Build environment (if necessary) (25th to 27th)
-  - I can likely still use my Design Project 1 Environment to save space
+> I can likely _still_ use my Design Project 1 Environment to save space
 * Apply research to see if a pen-testing example of vulnerability is possible (in the short term) (28th to )
 * Show application of Ripple20 vulnerabilities through pen-testing example (TBD)
 ***
