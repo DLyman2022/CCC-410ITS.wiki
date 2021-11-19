@@ -12,6 +12,10 @@ At least at this point in time, the main gist of this entire operation is to loo
 ## Documentation 
 [[Research]]
 > If I continue with this project, you will see research here, and, furthermore, it will be added to references. 
+
+> [[Outcomes]]
+
+> [["Documentation"]]
 ***
 
 ## Milestone Objectives
