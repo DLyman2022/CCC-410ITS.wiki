@@ -11,3 +11,6 @@ Second source of research: [https://www.jsof-tech.com/disclosures/ripple20/](htt
 > This resource is from those who discovered it, discovered between 2019 and 2020.
 
 > They give an overview of the extent of the potential damage (or impact), and other disclosures, to name a few. This includes detailing the risks as well as the mitigations, much like the previous source. However, they do talk more in depth about it as the ones who have discovered it in the first place-- they give us a technical overview to give us greater understanding, as well as the _specific_ vendors affected, not affected, pending (might be affected, but not confirmed yet), and those affected with low risk. They talk about the supply chain (extremely important-- to track down a single faulty piece is oftentimes trivial, but add a few zeroes and it becomes increasingly difficult). 
+
+Third source of research: [https://www.extrahop.com/company/blog/2020/ripple20-vulnerable-devices-and-attacks/](https://www.extrahop.com/company/blog/2020/ripple20-vulnerable-devices-and-attacks/)
+> This talks a bit about it, but also how to discover and (sorta) mitigate it (or at least help prevent it in a way)-- although it may also act as a way to promote their product, as well. Regardless, it does pose a way to help detect vulnerable systems and exploits. 
