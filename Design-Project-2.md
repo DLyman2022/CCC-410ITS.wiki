@@ -15,7 +15,6 @@ At least at this point in time, the main gist of this entire operation is to loo
 
 > [[Outcomes]]
 
-> [["Documentation"]]
 ***
 
 ## Milestone Objectives
@@ -28,8 +27,8 @@ At least at this point in time, the main gist of this entire operation is to loo
 * Start research (18th to 22nd)
 * Build environment (if necessary) (25th to 27th)
 > I can likely _still_ use my Design Project 1 Environment to save space
-* Apply research to see if a pen-testing example of vulnerability is possible (in the short term) (28th to )
-* Show application of Ripple20 vulnerabilities through pen-testing example (TBD)
+* Apply research to see if a pen-testing example of vulnerability is possible (in the short term) (28th to 5th )
+* Show application of Ripple20 vulnerabilities through pen-testing example (5th to 16th)
 ***
 
 ### Demonstration 
