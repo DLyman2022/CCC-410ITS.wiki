@@ -22,6 +22,10 @@
   - This is where you can find the [milestone](https://github.com/DLyman2022/CCC-410ITS/milestones) (a bit of a work in progress) for this Design Project.
 * [[Design Project 2]] 
 
+## Abstract, Problem, and Purpose
+* Below you will find a redirect in the wiki to bring you to the Abstract, Problem, and Purpose statements. 
+* [[Abstract, Problem, and Purpose]]
+
 ## Capstone Documentation 
 * [[Capstone References]]
 
