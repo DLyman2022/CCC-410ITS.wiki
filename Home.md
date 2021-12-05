@@ -20,6 +20,7 @@
 ## Capstone Design Projects
 * [[Design Project 1 Complete]]
   - This is where you can find the [milestone](https://github.com/DLyman2022/CCC-410ITS/milestones) (a bit of a work in progress) for this Design Project.
+  - [[Sprints 1/2/3/4]]
 * [[Design Project 2]] 
 
 ## Abstract, Problem, and Purpose
