@@ -12,4 +12,4 @@
 * **Background**: vSphere itself was created on April 21st of 2009. Since then, it has received constant updates. vCenter itself came around in 2003, but vSphere is what we would call a 'cloud virtualization platform' where instances of machines that you (or anyone else) may need. This has importance to my project because while I am currently running 3 machines locally (totaling about 100 GB of space), having a more available set of systems that I can access remotely would be ideal.
 * **Current State of Topic**: While there are other big names with Cloud Virtualization, such as AWS (with Amazon) and Microsoft Azure-- but vSphere has been big part of my entire collegiate career, as most classes have used it. Anything could be used, essentially, but this has been most of what I've used in my time at the college. 
 
-[[Capstone Documentation]]
+[[Capstone References]]
