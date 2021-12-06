@@ -13,3 +13,12 @@
 * **Current State of Topic**: While there are other big names with Cloud Virtualization, such as AWS (with Amazon) and Microsoft Azure-- but vSphere has been big part of my entire collegiate career, as most classes have used it. Anything could be used, essentially, but this has been most of what I've used in my time at the college. 
 
 [[Capstone References]]
+- Note, I haven't added these to my official capstone references yet, but the MLA Citations for the resources used in this case are below (in an MLA Format):
+
+[Guardian, Digital. “The History of Data Breaches.” Digital Guardian, 1 Dec. 2020, https://digitalguardian.com/blog/history-data-breaches.](https://digitalguardian.com/blog/history-data-breaches) 
+
+[Nordli, Brian. “Penetration Testing: What It Is, and How to Do It Well.” Built In, https://builtin.com/cybersecurity/penetration-testing. ](https://builtin.com/cybersecurity/penetration-testing)
+
+[Sec, Info. “The History of Penetration Testing.” Infosec Resources, 4 Sept. 2021, https://resources.infosecinstitute.com/topic/the-history-of-penetration-testing/. ](https://resources.infosecinstitute.com/topic/the-history-of-penetration-testing/)
+
+[“VMware History and Interactive Timeline.” VMware, 20 Oct. 2021, https://www.vmware.com/timeline.html. ](https://www.vmware.com/timeline.html)
