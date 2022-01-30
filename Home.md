@@ -24,6 +24,10 @@
 * [[Design Project 2]] 
 
 ## Capstone Sprints
+[[Sprint 1]]
+[[Sprint 2]]
+[[Sprint 3]]
+[[Sprint 4]]
 
 ## Abstract, Problem, and Purpose + Background and History
 * Below you will find a redirect in the wiki to bring you to the Abstract, Problem, and Purpose statements. In addition, a separate link will be provided for Background and History.
