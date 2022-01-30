@@ -23,6 +23,8 @@
   - [[Sprints 1/2/3/4 (Implementation Dependencies Table)]]
 * [[Design Project 2]] 
 
+## Capstone Sprints
+
 ## Abstract, Problem, and Purpose + Background and History
 * Below you will find a redirect in the wiki to bring you to the Abstract, Problem, and Purpose statements. In addition, a separate link will be provided for Background and History.
 * [[Abstract, Problem, and Purpose]]
