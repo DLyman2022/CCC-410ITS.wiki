@@ -10,11 +10,13 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 * Eventually demonstrate the progress of Sprint 1 
 
 ### Discrete Tasks
-* Do Kickoff Meeting ( January 20th )
+* Do Kickoff Meeting (January 20th)
+  * Do Week 3 Meeting (January 31st) 
+  * Do "Week 4" Meeting* (February 15th) *Destined to change, but at this point remains a week after week 4.
 * Do weekly progress reports and reflections (weekly)
 * Send emails to clients for further project development (1/31/22 - 2/4/22)
 * Continue tool research (see if anymore need to be added (2/1/22 - 2/6/22)
-* Test new tools 
+* Test new tools (2/2/22)
    - Tools we have used before shouldn't need to be tested
 * Create new test cases
 * Get VMs to cloud for easier access (Downtime permitting) 
