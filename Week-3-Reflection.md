@@ -20,4 +20,4 @@
 
 ## Thoughts/Ideas
 * If I am able to get access to a cloud environment (and therefore get more accessibility by having access _not confined to my home device_), I should be able to be a bit more productive while saving my computer space in the process. By having an actual network to work with rather than a home network that may actively put my systems at risk, there is a sense of 'increased security'. I may have a bit to network and configure, but it should not be too much of an issue. 
-* If this doesn't follow through, I will need to make sure a contingency plan is in place to get things rolling.  
+* If this doesn't follow through, I will need to make sure a contingency plan is in place to get started on moving things to 'the cloud'.  
