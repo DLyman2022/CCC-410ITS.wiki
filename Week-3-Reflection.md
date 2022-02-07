@@ -1,15 +1,22 @@
-# Week 2 Reflection
+# Week 3 Reflection
+
 ## Summary of Accomplishments + Tasks worked on + tasks completed 
-* To start, this was kind of a down week due to a crazy schedule (I'll explain in **Issues encountered**), but at the very least I was able to do research and am currently working towards incorporating up to 3 more tools by next week.
-* I was able to work on making updates to the GitHub (albeit a bit more sparsely than I would like to), and thankfully schedule sprint meetings. Unfortunately, there isn't much that I can say got completed at this point in time due to time constraints + my schedule. 
+* Accomplishments this week weren't exactly '_homeruns_', but they weren't uneventful.
+  1) Able to go through Week 3 Sprint 1 Meeting.
+  2) Able to send emails to capstone classmates and external professors
+     * The first email was sent in regards to MediaWiki + potential web application penetration testing applicability. 
+     * The second email was sent in regards to those creating VMs with exploitable purposes (Web App wise)   
+     * The third (and final) email was sent in regards to booting up Virtual Machines on vCenter/vSphere
+* Additionally, I have been able to update the Kanban Project Board for Sprint 1 for many meeting-related and email-related tasks-- structural tasks that would focus more on building out the project (again) should begin soon.
+* These aren't exactly the most exciting revelations, but the ball is at least rolling a bit faster now. 
 
 ## Issues encountered + how they were addressed  
-* Time constraints
-  * I would say that this is a common problem for all students. At this point, there is no real way to address it as it will take some time to get back into typical habits and routines. I am bound to them, and there isn't any way to change it at this point without making drastic changes to other classes. 
- * Additionally, time constraints mean I only have so much time to do homework, work, and an internship _in addition_ to Capstone-- but I am trying to make it work. 
+* There weren't that many issues-- it just came down to time constraints at first, but they were addressed pretty smoothly through emails and google meetings. Since some of the meeting times were 'out-of-scope', Professor Eastman and I were able to make the Week 3 meeting a reality without too many issues in the process. 
+* Otherwise, this week provided little to no issue at all. 
 
 ## Skills acquired/strengthened and lessons learned  
-* I would say that this first (technically second) week didn't bring about any new skills nor have old ones been strengthened, but the biggest lesson "learned" is that I am going to have to figure out how to better balance my time despite a crazy schedule. I know what I am capable of when all the pieces are together-- that much is true!
+* There weren't many things that I would call 'acquired' or 'strengthened' as far as skills go, but I could say that my ability to communicate (somewhat) effectively was at least slightly strengthened through the aforementioned meetings and back-and-forth emails. 
+* As far as lessons learned, I think that with effective time management, I was able to get more work and associated tasks accomplished than I have been able to in the previous week(s). Time is your friend-- if you work with it, it will find a way to work with you. 
 
 ## Thoughts/Ideas
-* As far as things go, in the Kickoff Meeting it was mentioned that I could send emails to select individuals. I did not do this initially _but_ this does not mean I have forgotten-- time and business + personal life getting in the way is a major factor. A lot of work with so little time can make it hard to get a lot done-- especially early in. My plan is to send those emails on either 1/31 or 2/1 (depending on other assignments, how my time ends up getting used, and so on).
+* If I am able to get access to a cloud environment (and therefore get more accessibility by having access _not confined to my home device_), I should be able to be a bit more productive while saving my computer space in the process. By having an actual network to work with rather than a home network that may actively put my systems at risk, there is a sense of 'increased security'. I may have a bit to network and configure, but it should not be too much of an issue. If this doesn't follow through, 
