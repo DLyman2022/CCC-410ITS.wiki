@@ -11,7 +11,7 @@ These were the biggest steps of progress, there wasn't too much done outside of 
 1) As of right now, outside of time, the only issue is creating one of at least two VMs-- namely Kali's OVA (don't have space for full OVA... going to find a work around when possible)... but it hasn't been effectively addressed at this point. I have made the issue known, but that is the most that I can do right now.
 
 ## Skills acquired/strengthened and lessons learned  
-1) Configuring systems from base images and deploying cloud/enterprise configurations are some of the skills strengthened, but as far as lessons learned-- sometimes size makes it difficult to deploy certain systems effectively (if at all)
+1) Configuring systems from base images and deploying cloud/enterprise configurations are some of the skills strengthened, but as far as lessons learned-- sometimes size makes it difficult to deploy certain systems effectively (if at all). I might have to find an alternative-- the other box is currently up in the air (not sure if it's necessary, but shouldn't take long to deploy) 
 
 ## Thoughts/Ideas
 1) There isn't much to say-- I was happy to get access to a cloud environment, but otherwise that is about it. There is still a lot of work to do before things can be completed-- but nothing is out of reach... although despite being an important week, it is a very light reflection. 
