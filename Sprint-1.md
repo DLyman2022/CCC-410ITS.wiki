@@ -2,6 +2,12 @@
 ### Deliverable Statement
 While I did give a _slight_ idea of what this sprint was about using the [Project Board](https://github.com/DLyman2022/CCC-410ITS/projects), the best way to describe this sprint is a "preliminary"-- all other sprints rely on sprint 1 to have at least meager success. This is the point where all tools should be definite (give or take a little wiggle room if a tool comes into play that provides good value). Additionally, I am hoping, as I will describe in my objectives, to get a proper testing environment (to put the exploits to work) and make contact with other "capstone-ees" to make this happen.
 
+**[Project Board](https://github.com/DLyman2022/CCC-410ITS/projects/3)**
+> This is where you will find the project board for this project. It is meant to show the tasks that either still remain open, need to be addressed, or have since then been closed.  
+
+[[System Inventory]]
+> Likely to be updated, but these are the current systems enabled.
+
 ### Objectives
 * Provide weekly progress reports and reflections to see what pace needs to be set. 
 * Continue adding sprints (this objective is solely based on if more come up-- more of an optional objective)
