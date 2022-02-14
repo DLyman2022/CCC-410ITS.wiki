@@ -5,8 +5,11 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 **[Project Board](https://github.com/DLyman2022/CCC-410ITS/projects/3)**
 > This is where you will find the project board for this project. It is meant to show the tasks that either still remain open, need to be addressed, or have since then been closed.  
 
+### Documentation 
 [[System Inventory]]
 > Likely to be updated, but these are the current systems enabled.
+[[System Configuration]]
+> This shows how the systems were created (configuration, networking, deployment) 
 
 ### Objectives
 * Provide weekly progress reports and reflections to see what pace needs to be set. 
