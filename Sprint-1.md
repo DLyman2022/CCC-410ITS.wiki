@@ -36,4 +36,4 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 * Get VMs to cloud for easier access (Downtime permitting) 
 
 ### Demonstration for Sprint 1
-[[Demonstration - Sprint 1)
+[[Demonstration - Sprint 1]]
