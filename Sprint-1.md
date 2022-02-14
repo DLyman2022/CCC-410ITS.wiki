@@ -8,6 +8,7 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 ### Documentation 
 [[System Inventory]]
 > Likely to be updated, but these are the current systems enabled.
+
 [[System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
 
