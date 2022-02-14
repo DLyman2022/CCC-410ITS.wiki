@@ -26,3 +26,37 @@ Going through the Setup Wizard and do the following:
 4) Uncheck the box that restricts RFC1918 Private Networks (Typically checked by default)
 5) Make sure the admin password you set/create is copied down somewhere and secure (don't do password123)
 
+### Setting up Ubuntu and CentOS
+Firstly, we will work with Ubuntu-- we would normally do this from a .iso file, but we have converted the initial VMs to OVA/OVF templates, so these will be the following instructions: 
+1) Named it capstone-Ubuntu
+2) Linux Guest OS ==> Enter a name in Clone/Deploy Wizard for computer name
+3) (If a domain has been created for you to set) Domain name ==> damion.local (or yourname.local), Area will be US + Location ==> Eastern.
+4) Set hardware clock to UTC, avoid using the customization script, and manually select custom settings for our Network.
+5) Edit NIC1 to prompt the user for an IPv4 address when specified to do so-- don't touch IPv6 though.
+6) Make sure you set primary DNS to 1.1.1.1, and a search path to add is damion.local (if it's available).
+
+Deploying it from a template: 
+1) Select New Virtual Machine ==> Deploy from template ==> Sys350 for Data Center ==> Select freshly made Ubuntu template
+2) Select it, name it capstone-Ubuntu (or similar), select sys350 again (for the location), super7.damion.local
+3) Datastore2 for storage + Thin provisioning
+4) Customize operation system ==> Select ubuntu.20.04 as the custom Guest OS, and then you can set the computer name to capstone-Ubuntu as well.
+5) Shouldn't need to do that much extra, but make sure you set an IP (10.0.17.X)-- the default gateway + DNS should be set previously.
+6) Check the summary and make sure nothing was configured incorrectly. 
+
+For CentOS 7, it is more-or-less the same: 
+1) Creating the VM from scratch will require CentOS 7 64-bit Guest OS , Datastore pointing to the .iso file, and thin provisioning on the disk/drive. 
+2) The defaults will be fine for the rest. 
+3) Afterwards, go through the installation process as you would normally. This means configurations being more-or-less defaulted in the installation process, although ubuntu-centos7 should be the hostname, the time should be Americas/New York or US/Eastern. 
+4) Make the deployer account with a strong password, and make it an administrative user.
+5) Normally, you would also run a few commands before disconnecting the CD drive (Client Device) and setting everything up to configure a screenshot named Base. The commands (normally) would be: ``sudo yum update`` ``sudo yum install`` ``open-vm-tools`` ``sudo yum install perl`` ``history -w -c`` ``sudo shutdown``. For your configuration, you may not have to do any of this, but that's just what had to be done prior to template deployment.
+
+Deploying the template for CentOS 7: 
+1) Select New Virtual Machine ==> Deploy from template ==> Sys350 for Data Center ==> Select CentOS7
+2) Select it, name it capstone-centos7 (or similar), select sys350 again (for the location), super7.damion.local (or super(X)) for compute resource.
+3) Datastore2 for storage + Thin provisioning
+4) Customize operation system ==> Select CentOS7 (64-bit/x64) as the custom Guest OS, and then you can set the computer name to capstone-centos7 as well.
+5) Shouldn't need to do that much extra, but make sure you set an IP (10.0.17.X), but the default gateway + DNS should be set previously.
+6) Check summary for misconfiguration.
+
+It should look something like this:
+![image](https://user-images.githubusercontent.com/54783242/153788568-f222aa43-ad5f-493e-8203-d0d08b3967f9.png)
