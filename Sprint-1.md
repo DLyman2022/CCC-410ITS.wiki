@@ -10,7 +10,7 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 > Likely to be updated, but these are the current systems enabled.
 
 [[Other outcomes]]
-> Not counting any progress reflections, this is slightly different
+> This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously.
 
 [[System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
