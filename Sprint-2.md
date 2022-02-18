@@ -15,12 +15,6 @@
 > This shows how the systems were created (configuration, networking, deployment) 
 
 ### Objectives
-* Provide weekly progress reports and reflections to see what pace needs to be set. 
-* Continue adding sprints (this objective is solely based on if more come up-- more of an optional objective)
-* Move/create systems, and network/configure systems in the cloud/vCenter/vSphere. 
-   - Contacted who I need to contact-- already in the works.
-* Make sure emails are sent to clients and/or outside sources to 1) Create vcenter environment, 2) Getting better test environments with a chance to exploit them, and 3) See if a potential collaboration is possible. 
-* Eventually demonstrate the progress of Sprint 1 
 
 ### Discrete Tasks
 
