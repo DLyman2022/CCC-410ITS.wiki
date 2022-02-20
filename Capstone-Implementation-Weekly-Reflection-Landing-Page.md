@@ -6,7 +6,7 @@ Hello! This page is meant to house my weekly reflections during each sprint.
 ### [[Week 4 Reflection]]
 
 ## Sprint 2
-
+### [[Sprint 2, Week 1 Reflection]]
 ## Sprint 3
 
 ## Sprint 4 
