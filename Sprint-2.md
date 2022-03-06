@@ -16,7 +16,7 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
 > This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously.
 
 [[Sprint 2 Documentation and Research]]
-> This will be an extension of [[Sprint 2 Outcomes], going over any information found plus any additional tools/techniques that could be of interest.
+> This will be an extension of [[Sprint 2 Outcomes]], going over any information found plus any additional tools/techniques that could be of interest.
 
 [[System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
