@@ -6,6 +6,9 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
 > This is where you will find the project board for this project. It is meant to show the tasks that either still remain open, need to be addressed, or have since then been closed.  
 
 ### Documentation 
+
+**NOTE**: System Inventory and System Configuration are reused assets from Sprint 1 (they haven't changed at this point). 
+
 [[System Inventory]]
 > Likely to be updated, but these are the current systems enabled.
 
