@@ -24,15 +24,19 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
 * Continue weekly progress reports and reflections to set the pace for the sprint.  
 
 ### Discrete Tasks
-* Make sure meetings are set for the 2nd/3rd weeks (Informal check-in and formal meeting)
-   * Both dates are TBD
+* Make sure meeting(s) are set with Joe for 1:1
+  -  February 23rd, 2022 @ 1:40 to 2 PM
 * Send emails to capstone students/outside sources-- which is more of a way for me to remember effective communication than anything. 
+  - [COMPLETED]
 * Progress reports and reflections are weekly discrete tasks.
+  - [COMPLETED WEEKLY]
 * Continue tool research + testing.
+  - [Still in the works, but gaining ground fast]
 * Configure new VMs 
    * This is more optional for this sprint-- this only happens _if_ the system gets wiped during this Sprint-- otherwise it is null and void.
 * Creating new test cases 
+  - [Still in the works]
 * Add more sprints (optional, but likely necessary...)
-
-### Demonstration for Sprint 1
+  - [Typically happens at least four or five times during the sprint]
+### Demonstration for Sprint 2
 [[Demonstration - Sprint 2]]
