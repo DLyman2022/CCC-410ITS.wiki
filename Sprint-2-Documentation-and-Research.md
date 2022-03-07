@@ -1,1 +1,1 @@
-https://archive.org/web/ 
+As far as things go, this page is dedicated to https://archive.org/web/ 
