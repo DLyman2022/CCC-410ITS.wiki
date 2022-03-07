@@ -28,6 +28,7 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
 * Keep contacting outside 'clients'/capstone students for collaboration and effective communication.
 * Eventually demonstrate the progress of Sprint 2
 * Continue weekly progress reports and reflections to set the pace for the sprint.  
+* Look through vulnerabilities from [here](https://nvd.nist.gov/vuln/search)-- this will bleed into Sprint 3
 
 ### Discrete Tasks
 * Make sure meeting(s) are set with Joe for 1:1
