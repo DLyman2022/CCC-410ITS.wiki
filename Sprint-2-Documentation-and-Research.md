@@ -7,7 +7,7 @@ During this period, a fair amount got done, and despite a couple of unturned sto
 
 2) Progress Reports/Reflections -
 
-3) Configuration/Exporting - 
+3) Configuration/Exporting - Everything more or less remains the same, but as things get changed more often, please look at [[System Inventory]] and [[System Configuration]]. To export a template, you can either refer to 
 
 4) Keeping an eye on vCenter - After noticing at least one or two instances in which the server/network had crashed/gone down. This is less a task and more a constant reminder to check the server to maximize uptime... but it still has to completed, otherwise the system downtime could range from hours to weeks if left unchecked! While the latter is an exaggeration, it is a realistic expectation for anything left unchecked. If we leave anything unchecked for long enough, the likelihood that it remains offline could be as long as it takes for a user (or users) to bring it back up. Typically, it can be as quick as 20 to 30 minutes, or as slow as a complete hour.
 
