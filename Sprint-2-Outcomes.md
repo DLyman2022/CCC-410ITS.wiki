@@ -1,7 +1,7 @@
 As far as things go, this page is dedicated to write-ups and documentation of work done/tasks completed during the current sprint. 
 
 ### Writeups of tasks completed/tasks in-the-works 
-During this period of weeks dedicated to this sprint, a fair amount got done, and despite a couple of unturned stones (tasks), I would say it was pretty productive. Unlike the last sprint, this is less on how the systems got configured, and more on just the tasks completed/mostly completed. The documentation and research can be found here: [[Sprint 2 Outcomes]].
+During this period of weeks dedicated to this sprint, a fair amount got done, and despite a couple of unturned stones (tasks), I would say it was pretty productive. Unlike the last sprint, this is less on how the systems got configured, and more on just the tasks completed/mostly completed. 
 
 1) Kickoff Meetings - These meetings (for this sprint) have been completed. The first one was a 1:1 for Sprint Updates with the instructor, while the second was a 1:1 meeting with another student for potential collaboration. At this point, we do not see much happening, even though both share similarities, albeit in a different way. For example, my project focuses on web application penetration testing, and his on an _extremely_ particular web application vulnerability. We were able to talk to each other about our projects, and we will remain in contact with each other, but at the moment this has been halted. 
 
@@ -19,3 +19,9 @@ During this period of weeks dedicated to this sprint, a fair amount got done, an
 ![image](https://user-images.githubusercontent.com/54783242/157138767-208ff016-295a-41b7-9e6e-d829763eba36.png) 
 
    * The only notable issue I can find here is that it does not seem to work (well) for sites with a lot of history-- trying it on something like Yahoo, Youtube, or Facebook hasn't been as successful. I will look into this a bit more to see if there is a resolution in place. 
+
+### Tools I have my eye on
+* While trying to gather at least a couple more tools to perform this with, I have my eyes set on taking a good look at these either this week or during Spring Break (in conjunction with NIST vulnerabilities, too...):
+1) https://github.com/helich0pper/Karkinos 
+2) https://github.com/whiterabb17/sifter 
+3) https://www.kali.org/tools/commix/ 
