@@ -7,16 +7,13 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
 
 ### Documentation 
 
-**NOTE**: System Inventory and System Configuration are reused assets from Sprint 1 (they haven't changed at this point). 
+**NOTE**: System Inventory and System Configuration are reused assets from Sprint 1 (they haven't changed at this point... but are still vital to the project). 
 
 [[System Inventory]]
 > Likely to be updated, but these are the current systems enabled.
 
 [[Sprint 2 Outcomes]]
-> This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously.
-
-[[Sprint 2 Documentation and Research]]
-> This will be an extension of [[Sprint 2 Outcomes]], going over any information found plus any additional tools/techniques that could be of interest.
+> This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously. This is where the bulk of most documentation and any additional research will come in, as well.
 
 [[System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
