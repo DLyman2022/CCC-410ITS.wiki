@@ -1,7 +1,7 @@
 As far as things go, this page is dedicated to write-ups and documentation of work done/tasks completed during the current sprint. 
 
 ### Writeups of tasks completed/tasks in-the-works 
-During this period of weeks dedicated to this sprint, a fair amount got done, and despite a couple of unturned stones (tasks), I would say it was pretty productive. Unlike the last sprint, this is less on how the systems got configured, and more on just the tasks completed/mostly completed. The documentation and research can be found here: [[Sprint 2 Documentation and Research]]
+During this period of weeks dedicated to this sprint, a fair amount got done, and despite a couple of unturned stones (tasks), I would say it was pretty productive. Unlike the last sprint, this is less on how the systems got configured, and more on just the tasks completed/mostly completed. The documentation and research can be found here: [[Sprint 2 Outcomes]].
 
 1) Kickoff Meetings - These meetings (for this sprint) have been completed. The first one was a 1:1 for Sprint Updates with the instructor, while the second was a 1:1 meeting with another student for potential collaboration. At this point, we do not see much happening, even though both share similarities, albeit in a different way. For example, my project focuses on web application penetration testing, and his on an _extremely_ particular web application vulnerability. We were able to talk to each other about our projects, and we will remain in contact with each other, but at the moment this has been halted. 
 
