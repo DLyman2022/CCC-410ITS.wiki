@@ -42,5 +42,5 @@ This sprint is focused on building off the previous sprint (obviously)-- of cour
   - [Still in the works]
 * Add more sprints (optional, but likely necessary...)
   - [Typically happens at least four or five times during the sprint]
-### Demonstration for Sprint 2
+### Demonstration/ for Sprint 2
 [[Demonstration - Sprint 2]]
