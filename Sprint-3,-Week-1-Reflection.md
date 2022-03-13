@@ -21,5 +21,7 @@ Nothing new was acquired nor strengthened, but the only lesson(s) learned is nev
 Some things to keep in mind for this next week of the sprint (whether it happens during or after spring break) is:
 
 1) Update References 
-2) Create a separate switch for the environment 
+2) Create a separate switch for the environment!
 3) Test tools (experiment and see what can be done with the tools-- not the full test, but just seeing how the tools work in a live environment). 
+
+I can't think of much right now, but these are three crucial ones that come to mind at the time of writing this reflection. 
