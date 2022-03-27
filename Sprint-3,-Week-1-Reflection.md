@@ -1,4 +1,4 @@
-## Week 3, Sprint 3 Reflection
+## Week 1, Sprint 3 Reflection
 
 ### Accomplishments? Tasks Worked On/Completed? 
 Accomplishing is a strong word-- this was a busy week in and out of the classroom and therefore I cannot say that things got completed this week _but_ as far as working on things go:
