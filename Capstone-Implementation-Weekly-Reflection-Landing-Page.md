@@ -11,4 +11,5 @@ Hello! This page is meant to house my weekly reflections during each sprint.
 ### [[Sprint 2, Week 3 Reflection]]
 ## Sprint 3
 ### [[Sprint 3, Week 1 Reflection]]
+### [[Sprint 3, Week 2 Reflection]]
 ## Sprint 4 
