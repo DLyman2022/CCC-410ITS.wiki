@@ -1,5 +1,21 @@
 As far as things go, this is dedicated to write-ups and any documentation of any work done/tasks completed during the sprint. I do apologize that this is running a bit behind!
 
 ### Writeups of tasks completed/tasks in-the-works
+During this period of weeks, I had gotten a lot done, but a lot of progress has been recently undone due to recent developments-- some of which have delayed this documentation/outcomes. So what I am going to do is lay what had been done first, before moving on to any issues.
+
+1) Kickoff Meetings - These meetings have been completed, albeit with varying levels of success throughout the sprint. The first one detailed a 1:1 for Sprint Updates with the instructor, while others have been less 'meetings', and more ways to communicate among people outside of the project providing support. This includes, but is not limited to:
+   * Providing helpful tips or tools that I can use
+   * Providing any instructions on how to build things (like vulnerable environments or home penetration testing kits)
+   * Brainstorm any new ideas that I can incorporate into the project.
+
+Most times, this has been extremely helpful and while (as I mentioned) things took a big hit when I lost a lot of my work due to vCenter officially being wiped (my exports were lost, unfortunately, which means I will have to spend a bit of time over the next two weeks making up lost time), the meetings serve their purpose as things have been moving gradually forward. 
+
+2) Progress Reports/Reflections - While I have been lacking in the progress department (my fault, and no one else), they are a weekly task that should be completed. I may not provide as much progress as I would like-- mainly due to the mess that is my senior semester-- but that doesn't mean that there hasn't been any. There was a lot of progress-- the keyword being _was_... with my system essentially becoming kaput, there is a scramble to make things work. The work started out fast but ended up slowing quickly due to the current revelations. 
+
+3) Configuration/Exporting - To put this one briefly, this was a major success until about last week -- when the system ended up getting wiped, along with the partitions I had stored the exports on. So, on one hand, things are a mess right now _but_ can be quickly rectified. On the other hand, it is not my first rodeo configuring virtual machines, but it may take a collective few hours to do the following moving forward:
+   * Configuring firewall (should not take long, but to complete the second part of it requires other VMs to work to access GUI)
+   * If I decide to use a box for Windows Server (likely 2019), setting everything up to work should take a little bit because of domain joins (if I decide to do that) and configuring active directory and domain services 
+
+
 
 ### Additional Information
