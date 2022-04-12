@@ -15,6 +15,9 @@ Most times, this has been extremely helpful and while (as I mentioned) things to
 3) Configuration/Exporting - To put this one briefly, this was a major success until about last week -- when the system ended up getting wiped, along with the partitions I had stored the exports on. So, on one hand, things are a mess right now _but_ can be quickly rectified. On the other hand, it is not my first rodeo configuring virtual machines, but it may take a collective few hours to do the following moving forward:
    * Configuring firewall (should not take long, but to complete the second part of it requires other VMs to work to access GUI)
    * If I decide to use a box for Windows Server (likely 2019), setting everything up to work should take a little bit because of domain joins (if I decide to do that) and configuring active directory and domain services 
+   * Setting up Kali, CentOS 7 and other boxes (setting up networking so that all can communicate is a big part of this
+   * Building up a home penetration testing kit (not hard, just a bit time consuming)
+Otherwise, nothing too crazy here but I have a lot of stuff to do for this.
 
 
 
