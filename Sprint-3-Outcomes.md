@@ -35,4 +35,17 @@ This portion will cover not only things from this sprint but some of the neglect
 
 2) Making a separate network switch - Originally, this was meant for when vCenter/ESXi was still a part of the system/network... but with that not exactly being the case anymore, unless I do something similar to this in VMWare, this isn't exactly as much of a need. Although I will keep it in mind, as this would be ultimately dependent on my systems being up and running first to test if it works, to begin with. 
 
-3) As for other Sprint 3 'On Hold' tasks, such as executing/finalizing tests, generating the penetration test, and determining Rules of Engagement (RoE)-- up to two of them will have to be put off until the system is back up and running 
+3) As for other Sprint 3 'On Hold' tasks, such as executing/finalizing tests, generating the penetration test, and determining Rules of Engagement (RoE)-- up to two of them will have to be put off until the system is back up and running. Rules of Engagement will likely never happen as this meant to have some greater bearings against live systems (in an active environment, like public business), but generating a penetration test and executing any final tests will likely be a thing for next week. 
+
+4) For other sprints, such as Sprint 2, I had some test cases that were in the works before, but they will need to be redone for the new environment, as well as creating new scenarios given the new environment. With the new test cases and scenarios, I can test and polish them. This also brings it back to Exporting VMs-- I did that but unfortunately, the exports weren't working correctly when importing them, and since they were a part of the partitions that got deleted, there wasn't any way to continue working on that. 
+
+## Wrap Up
+In the grand scheme of things, things are either going to work exceptionally better than you intended, not as great as you intended, or not at all-- I am grateful for the successes, but these hardships are going to take some time to get through in order for even minimal success. 
+
+Below, I will link things that have been updated and that will need to be updated, and list some more impromptu tasks:
+
+**Updated**
+
+**To Be Updated**
+
+**Impromptu Tasks** 
