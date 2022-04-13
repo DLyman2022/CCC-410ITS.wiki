@@ -25,8 +25,14 @@ Otherwise, nothing too crazy here but I have a lot of stuff to do for this.
    * Firstly, spots that do not have text explaining anything below them (explaining why the source is being used) will need to have text typed up.
    * I plan to do a much better job updating references as the project nears the eventual ultimatum.
 
-6) Creating the document/Adding some documents - This is quite easy, and realistically could have been made from the moment I started this project last semester. The problem is, as I would put it, that there was no starting ground for the document and therefore it would remain blank. I have made the document, and during this week, I will add it to the Capstone folder. A separate document that is linked to a different unlisted task, which is the 'Home Pentesting Lab', will also be added to the list with 'progress checks' to show how far along it is.
+6) Creating the document/Adding some documents - This is quite easy, and realistically could have been made from the moment I started this project last semester. The problem is, as I would put it, that there was no starting ground for the document and therefore it would remain blank. I have made the document, and this week, I will add it to the Capstone folder. A separate document that is linked to a different unlisted task, which is the 'Home Pentesting Lab', will also be added to the list with 'progress checks' to show how far along it is.
    * I am planning to do as much as I can with the project overall because a dependency here is that I can do this ASAP but I need to start setting up some new(er) VMs. 
 
-
 ### Additional Information
+This portion will cover not only things from this sprint but some of the neglected portions that never got mentioned again from other sprints. Firstly, to cover  the 'In progress' parts of Sprint 3: 
+
+1) Reinstalling Tools after Cyber.local Outage - This was originally in progress, then 'technically' completed, but with the system no longer active, and therefore the availability has essentially been lost on-campus, this is currently being moved to 'On Hold' until my new systems are online. But, not to worry, this will be completed either this week or early next week. It is unfortunate that it went from two steps forward to three steps back. It will eat up a lot of time, but I am currently trying to map out how I am going to do this. 
+
+2) Making a separate network switch - Originally, this was meant for when vCenter/ESXi was still a part of the system/network... but with that not exactly being the case anymore, unless I do something similar to this in VMWare, this isn't exactly as much of a need. Although I will keep it in mind, as this would be ultimately dependent on my systems being up and running first to test if it works, to begin with. 
+
+3) As for other Sprint 3 'On Hold' tasks, such as executing/finalizing tests, generating the penetration test, and determining Rules of Engagement (RoE)-- up to two of them will have to be put off until the system is back up and running 
