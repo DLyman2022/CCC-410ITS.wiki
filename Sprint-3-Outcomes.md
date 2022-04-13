@@ -40,12 +40,23 @@ This portion will cover not only things from this sprint but some of the neglect
 4) For other sprints, such as Sprint 2, I had some test cases that were in the works before, but they will need to be redone for the new environment, as well as creating new scenarios given the new environment. With the new test cases and scenarios, I can test and polish them. This also brings it back to Exporting VMs-- I did that but unfortunately, the exports weren't working correctly when importing them, and since they were a part of the partitions that got deleted, there wasn't any way to continue working on that. 
 
 ## Wrap Up
-In the grand scheme of things, things are either going to work exceptionally better than you intended, not as great as you intended, or not at all-- I am grateful for the successes, but these hardships are going to take some time to get through in order for even minimal success. 
+In the grand scheme of things, things are either going to work exceptionally better than you intended, not as great as you intended, or not at all-- I am grateful for the successes, but these hardships are going to take some time to get through in order for even minimal success. (I can't believe that I forgot to submit the assignment)
 
-Below, I will link things that have been updated and that will need to be updated, and list some more impromptu tasks:
+Below, I will link things that have been updated and that will need to be updated.
 
 **Updated**
 
+[[Capstone References]]
+
+[[Current list of tools in mind]]
+
+
 **To Be Updated**
 
-**Impromptu Tasks** 
+[[Capstone References]]
+
+[[System Inventory]]
+
+[[System Configuration]] (This one probably doesn't need to be touched, but I am keeping it in mind as it will show what work was done with the systems, perhaps so someone could replicate it if they wanted to)
+
+Overall, while there are definitely hardships that I have detailed, there is still exceptional progress moving forward. 
