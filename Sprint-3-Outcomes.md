@@ -21,7 +21,12 @@ Otherwise, nothing too crazy here but I have a lot of stuff to do for this.
 
 4) Updating Tool List - This didn't really take that much to do-- I essentially just updated [this list](https://github.com/DLyman2022/CCC-410ITS/wiki/Current-list-of-tools-in-mind) to fit with the tools I had in mind to use. I figure that this will likely be updated one last time as there is now a gap (due to the aforementioned issues). This was a menial task since it just required updating the list. 
 
-5) Updating References - Oh boy... where to start? I have been notoriously awful with this-- not out of spite but because when we went through the two potential projects, I had made some initial references-- but I never appended the new references over to the reference list that I had made. I consistently let this one slide because it continued to pass my mind each and every 
+5) Updating References - Oh boy... where to start? I have been notoriously awful with this-- not out of spite but because when we went through the two potential projects, I had made some initial references-- but I never appended the new references over to the reference list that I had made. I consistently let this one slide because it continued to pass my mind each and every week due to the class workloads. This one is about 90% there because the references have been added _but_ there are at least two more things I need to do:
+   * Firstly, spots that do not have text explaining anything below them (explaining why the source is being used) will need to have text typed up.
+   * I plan to do a much better job updating references as the project nears the eventual ultimatum.
+
+6) Creating the document/Adding some documents - This is quite easy, and realistically could have been made from the moment I started this project last semester. The problem is, as I would put it, that there was no starting ground for the document and therefore it would remain blank. I have made the document, and during this week, I will add it to the Capstone folder. A separate document that is linked to a different unlisted task, which is the 'Home Pentesting Lab', will also be added to the list with 'progress checks' to show how far along it is.
+   * I am planning to do as much as I can with the project overall because a dependency here is that I can do this ASAP but I need to start setting up some new(er) VMs. 
 
 
 ### Additional Information
