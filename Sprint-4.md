@@ -1,6 +1,7 @@
-# Sprint 3 (March 13th - April 3rd)
+# Sprint 4 (April 4th - April 24th)
 ### Deliverable Statement
 
+As the ultimatum to the project, this sprint has the main focus of essentially wrapping up all loose ends (which there are _a lot of_ right now), and putting a cap on this project. Anything pushed back that I may or may not have mentioned will be done here during the sprint. Sprint 3 was successful until the collapse of my system... this is a concern but not the worst thing that could have happened. System availability is a huge issue that will likely have to be rectified by hooking up a local system (again). Essentially all the work I did through 3 Sprints has unfortunately been wiped clean, but it should not take too long to rectify the issue. 
 
 
 **[Project Board](https://github.com/DLyman2022/CCC-410ITS/projects/6)**
