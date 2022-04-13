@@ -19,6 +19,9 @@ Most times, this has been extremely helpful and while (as I mentioned) things to
    * Building up a home penetration testing kit (not hard, just a bit time consuming)
 Otherwise, nothing too crazy here but I have a lot of stuff to do for this.
 
+4) Updating Tool List - This didn't really take that much to do-- I essentially just updated [this list](https://github.com/DLyman2022/CCC-410ITS/wiki/Current-list-of-tools-in-mind) to fit with the tools I had in mind to use. I figure that this will likely be updated one last time as there is now a gap (due to the aforementioned issues). This was a menial task since it just required updating the list. 
+
+5) Updating References - Oh boy... where to start? I have been notoriously awful with this-- not out of spite but because when we went through the two potential projects, I had made some initial references-- but I never appended the new references over to the reference list that I had made. I consistently let this one slide because it continued to pass my mind each and every 
 
 
 ### Additional Information
