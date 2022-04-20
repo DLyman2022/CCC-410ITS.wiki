@@ -21,4 +21,9 @@ Skills acquired/strengthened? Not exactly... but Lessons Learned? Absolutely. Th
 As the ultimatum approacheth, it is pretty much going to fall on a final couple of days to make things work as intended. As already mentioned, the work will be completed en masse due to (1) Time Constraints and (2) Personal issues-- but some big things to accomplish in the next (and essentially, final) part of the sprint include:
 1) Testing out specific exploits (accompanying NIST)
 2) Making sure tests work as intended
-3)  
+3) Updating all tasks 
+4) Make sure tools work as intended, which is a no-brainer.
+5) References completed
+6) Polish remaining work.
+
+Albeit _very_ vague, these are big plans that ultimately overlap. Hoping for the best over the next few days! 
