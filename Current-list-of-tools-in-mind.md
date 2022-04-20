@@ -34,7 +34,7 @@ I will work more with this tool later on in the week, but it definitely provides
 * Whether this one gets looked at from: https://commixproject.com/ or the link(s) above (courtesy of GitHub user: https://github.com/stasinopoulos), there is much to be desired. It seems to have developed recently, but thankfully the nature of this open-sourced penetration testing tool can hold its own weight! This tool, to my knowledge, focuses solely on the exploitation of Command Injection (hence the Comm[and] [I]njection E[x]ploiter name), and by running it as it was meant to be intended, it should be viable for finding bugs, vulnerabilities, and any possible errors that a website/web application has to offer. The only issue I can see with this is that it will take a bit of time to understand exactly the best way to run it-- it seems that any parameters or strings might have to be very specific, or else the program may not run correctly. This is likely only limited by how the strings or parameters get passed-- but like the other two tools, will see some action in at least the next week.
 
 9) Sn1per (found [here](https://github.com/1N3/Sn1per) (Will need to add to references)
-* Sn1per, which is a bit older but no less useful than any tool I have come in contact with, provides value as an Attack Surface Management platform. I understand that it might be late to add tools, but this is a tool that I _might_ be able to implement due to being able to used for:
+* Sn1per, which is a bit older but no less useful than any tool I have come in contact with, provides value as an Attack Surface Management platform. I understand that it might be late to add tools, but this is a tool that I _might_ be able to implement due to being able to use for:
    * Attack Surface Discovery
    * Penetration Testing purposes
    * Visual Recon
@@ -44,3 +44,5 @@ I will work more with this tool later on in the week, but it definitely provides
    * Vulnerability Management 
    * Web Application Scans 
    * and so on...
+
+It provides plenty of value due to all of its over (will continue updating soon)
