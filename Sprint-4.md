@@ -23,7 +23,7 @@ As the ultimatum to the project, this sprint has the main focus of essentially w
 > Likely to be updated in the next week.
 
 [Current tools in mind](https://github.com/DLyman2022/CCC-410ITS/wiki/Current-list-of-tools-in-mind)
-> This is a list I created last year, but it will be updated as more tools come to mind (Recently Updated on 3/25/2022)
+> This is a list I created last year, but it will be updated as more tools come to mind (Recently Updated on 4/20/2022)
 
 ### Objectives
 * Run through reflections/progress reports weekly
@@ -34,7 +34,7 @@ As the ultimatum to the project, this sprint has the main focus of essentially w
 
 ### Discrete Tasks 
 * Set Kickoff meetings/meetings
-   * Including one with instructor (Time and Date: TBD)
+   * Including one with the instructor (Time and Date: Wednesday, April 20th @ 9:30 to 9:50 AM)
 * Rebuild network and VMs 
 * Adding more sprints (when needed)
 * Completing reports/reflections 
