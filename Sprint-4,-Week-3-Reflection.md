@@ -8,6 +8,13 @@ The only issues, personally, were issues surrounding time. Those issues, of cour
 
 ### Skills acquired/strengthened? Any Lessons Learned?
 Nothing necessarily acquired, nor strengthened that is any different from previous Sprint reflections. However, Lessons Learned comes down to one of two things:
-1) Sometimes personal matters get in the way, and you can't always plan for them to get in the way of work (more of a personal one that only relates to the project in the sense 
+1) Sometimes personal matters get in the way, and you can't always plan for them to get in the way of work (more of a personal one that only relates to the project in the sense that it stopped me from doing work)
+2) No matter how hard you try to make things work, things might end up working better than you expect if you take a breather for a moment and backtrack. Take a breath-- inhale and exhale-- we're almost there!
 
 ### Thoughts or Ideas? Things to be done in the next part of the sprint
+The only things I need to reference here is that I have some things to wrap up. While technically things should have been wrapped up Sunday (4/24/2022), I have plans to wrap up a majority (at least that I can demonstrate) starting between today and tomorrow, with Wednesday being the latest possible time. Everything is on the line and at this point, there is nothing upcoming after this Sprint so therefore, there is nothing more I can say... however (as mentioned), there will be additional work wrapped up leading up to May 2nd. 
+
+I just want to have something presentable for demonstration/documentation by Wednesday (at the latest), where a bulk of the work is slated for post-Tuesday/Wednesday. Otherwise, the only things on the 'chopping block' are:
+1) Wrap up loose ends where necessary/updated GitHub 
+2) Begin work on site organization (planning on doing this once I have wrapped up any outcomes/documentation/demonstration)
+3) Create additional video(s) and presentation to demonstrate my progress for the project. 
