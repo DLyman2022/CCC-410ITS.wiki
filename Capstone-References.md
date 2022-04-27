@@ -1,12 +1,12 @@
-(NEED TO REUPDATE-- MOST RECENT UPDATES DID NOT SAVE!) (Just need to write about the _new_ sources)
+
 | | Citation |
 | -- | -- |
 | [1](references#1) | [Al-Ahmad, Ahmad, et al. “Pen Testing for Web Applications.” International Journal of Information Technology and Web Engineering, vol. 7, no. 3, July 2012, p. 1. EBSCOhost, search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=edsgao&AN=edsgcl.311498712&site=eds-live&scope=site.](https://go-gale-com.cobalt.champlain.edu/ps/i.do?p=AONE&u=vol_b92c&id=GALE%7CA311498712&v=2.1&it=r&sid=ebsco)
 | | This will help me in the pursuit of honing down the tools, through a technical preparation that will require many steps, as there will be many tests before the project really takes off. This should be a substantial piece of information to help me understand this topic a bit more.  |
 [2](references#2) | [“Commix: Kali Linux Tools.” Kali Linux, 10 Feb. 2022, https://www.kali.org/tools/commix/.](https://www.kali.org/tools/commix/)
-| |   |
+| | While this will technically be a two-part reference (as there is one from GitHub, and one directly from kali.org), this specific reference points to the Kali website for this tool _specifically_. It is essentially a  'documentation page' that is used on Kali. It helps me check the usage (which can also be done in the command line) of any options or flags.       |
 [3](references#3) | [Commixproject. “Commixproject/Commix: Automated All-in-One OS Command Injection Exploitation Tool.” GitHub, https://github.com/commixproject/commix. ](https://github.com/commixproject/commix)
-| |   |
+| | Essentially the GitHub version of the above reference, you may find this even more useful because it can be installed either as shown on Kali version or the GitHub version. There is a user manual detailing usage, techniques, downloads and updates, any module development, and the license. We can also see the usage of exploitation (it gives usage examples, filter bypasses, target applications, any command injection testbed, and getting shells to maintain any persistence or gain footholds in a system or application) and plenty of information surrounding the tool.  |
 [4](references#4) | [helich0pper. “Helich0pper/Karkinos: Penetration Testing and Hacking CTF's Swiss Army Knife with: Reverse Shell Handling - Encoding/Decoding - Encryption/Decryption - Cracking Hashes / Hashing.” GitHub, https://github.com/helich0pper/Karkinos. ](https://github.com/helich0pper/Karkinos)
 | |   |
 [5](references#5) | [“Lynis: Kali Linux Tools.” Kali Linux, 10 Feb. 2022, https://www.kali.org/tools/lynis/. ](https://www.kali.org/tools/lynis/)
