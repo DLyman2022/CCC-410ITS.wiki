@@ -45,4 +45,4 @@ I will work more with this tool later on in the week, but it definitely provides
    * Web Application Scans 
    * and so on...
 
-It provides plenty of value due to all of its over (will continue updating soon)
+It provides plenty of value due to all of its overall features, and while I feel I may not be doing the tool any justice here-- it is a valuable piece. My only concern is that I would just be unsure if it has as much of a place in this project as I am making it out to be-- it may have a lot of value or meager value-- but that is to be determined. 
