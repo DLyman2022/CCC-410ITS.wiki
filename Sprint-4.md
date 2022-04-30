@@ -14,6 +14,14 @@ As the ultimatum to the project, this sprint has the main focus of essentially w
 [[System Inventory]]
 > Will be updated eventually.
 
+[[New System Inventory]]
+> Updated version, can also be found above, but is directly linked here.
+
+As part of a mental checklist, I always make sure that they can:
+1) Ping one another 
+2) Ping google.com 
+3) Check for updates (by proxy, if it can ping google.com, things should be ok!) 
+
 [[Sprint 4 Outcomes]]
 > This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously. This is where the bulk of most documentation and any additional research will come in, as well.
 
