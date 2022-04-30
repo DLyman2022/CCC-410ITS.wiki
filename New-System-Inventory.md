@@ -6,4 +6,4 @@ These are the new IPs (and while I could keep the old and update the old... I wa
 
 Reason(s) for getting rid of the firewall:
 1) While a nice piece of a system in most cases, felt unnecessary at this point in time. 
-2) Certain issues involving networking allowed me to just use the VMWare systems
+2) Certain issues involving networking allowed me to just use the VMWare systems options (like NAT or VMnet)
