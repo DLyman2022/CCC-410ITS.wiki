@@ -17,7 +17,24 @@ In this case, we want to follow these steps:
 5) You can either choose to `Finish` or change/add/delete some Hardware (beef up how much memory, change the Network Adapter, add or decrease the number of processors, et cetera)
 6) Voila! Just wait for it to start, and you have a VM.
 
-As for the configuration portion, I threw these on VMNet 0 so that each box could communicate-- which is a far cry from actually setting it up the way I had done in [[System Configuration]]. The IPs had all been put on a 10.0.0.xxx/24 address range. With fewer moving parts, there is less to write about, refer to all the IPs as listed earlier at [[New System Inventory]]. There really isn't much extra to throw in as this doesn't require as much work (going from an OVA, setting datastores, et cetera). There would, however, be a bit more work if I had done:
+As for the configuration portion, I threw these on VMNet 0 so that each box could communicate-- which is a far cry from actually setting it up the way I had done in [[System Configuration]]. The IPs had all been put on a 10.0.0.xxx/24 address range. With fewer moving parts, there is less to write about, refer to all the IPs as listed earlier at [[New System Inventory]]. There really isn't much extra to throw in as this doesn't require as much work (going from an OVA, setting datastores, et cetera). Another thing to note is how to set the network adapter (in our case) to VMnet0:
+
+![image](https://user-images.githubusercontent.com/54783242/166336229-3826b16b-a571-46fb-9c54-b9f311454f0c.png)
+
+1) Right click ==> Settings
+
+2a) In Virtual Machine Settings, go to Network Adapter:
+
+![image](https://user-images.githubusercontent.com/54783242/166336401-9e9edcc1-f77e-404a-b8d9-b7f565376a5d.png)
+
+2b) You can also get to the same page by clicking here:
+
+![image](https://user-images.githubusercontent.com/54783242/166336626-a47f5e24-b69c-4ebd-98d6-6af26eb7cfbe.png)
+
+Either way, you should end up on the same page under step 2a.
+
+
+Again, there is less to show here than the System Configurations document. There would, however, be a bit more work if I had done:
 
 1) Created an Active Directory box to make a domain/domain controller
 2) Added a firewall (vyos or pfsense, for example)
