@@ -3,8 +3,9 @@ To follow these steps, make sure you are running VMWare Workstation, and that yo
 
 Realistically, there was not a whole lot to do because I just went through using ISOs (supplied either by the websites themselves or if you have access to some ISOs through Champlain, you can obtain them there). Compared to using vCenter/SuperMicro and other related software, you do not have to run through the same instructions found in [[System Configuration]]. Here are some basic steps:
 
-## Adding a VM + Configurations 
+## Adding a VM + Configurations (Part 2) 
 First thing's first-- creating a new VM requires you to hit File --> New Virtual Machine (as shown below):
+
 ![image](https://user-images.githubusercontent.com/54783242/166299290-a18e283c-7dfc-4ded-aea8-15a5e4af090f.png)
 
 In this case, we want to follow these steps:
@@ -14,4 +15,10 @@ In this case, we want to follow these steps:
 3) Browse to where the ISO is (whichever you want to deploy), and on the next screen, give it a name (either one that identifies it and a project you are working on, or just an identifier if you aren't working on one)
 4) On the next page, I personally have used a maximum disk size of somewhere between 20-30 GBs, and personally, split it into multiple files. 
 5) You can either choose to `Finish` or change/add/delete some Hardware (beef up how much memory, change the Network Adapter, add or decrease the number of processors, et cetera)
-6) Voila! Just wait for it start up. 
+6) Voila! Just wait for it to start, and you have a VM.
+
+As for the configuration portion, I threw these on VMNet 0 so that each box could communicate-- which is a far cry from actually setting it up the way I had done in [[System Configuration]]. The IPs had all been put on a 10.0.0.xxx/24 address range. With fewer moving parts, there is less to write about, refer to all the IPs as listed earlier at [[New System Inventory]]. There really isn't much extra to throw in as this doesn't require as much work (going from an OVA, setting datastores, et cetera). There would, however, be a bit more work if I had done:
+
+1) Created an Active Directory box to make a domain/domain controller
+2) Added a firewall (vyos or pfsense, for example)
+3) Remained on the remote system had it not gone down. If you would like to build your environment that way, please refer to [[System Configuration]]
