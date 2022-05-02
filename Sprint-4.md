@@ -12,7 +12,7 @@ As the ultimatum to the project, this sprint has the main focus of essentially w
 
 
 [[System Inventory]]
-> Will be updated eventually.
+> This is the older version, newer version is found below
 
 [[New System Inventory]]
 > Updated version, can also be found above, but is directly linked here.
@@ -29,6 +29,9 @@ As part of a mental checklist, I always make sure that they can:
 > This shows how the systems were created (configuration, networking, deployment) 
 > This part may not be needed at all, but this comes down to when and if the system gets wiped since it is being worked through a class system/network.
 > Likely to be updated in the next week.
+
+[[New System Configuration]]
+> This shows the not-so-painstaking process of bringing the systems up.
 
 [Current tools in mind](https://github.com/DLyman2022/CCC-410ITS/wiki/Current-list-of-tools-in-mind)
 > This is a list I created last year, but it will be updated as more tools come to mind (Recently Updated on 4/20/2022)
